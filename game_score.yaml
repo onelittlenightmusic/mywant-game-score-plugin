@@ -23,6 +23,11 @@ wantType:
       tile-readout: team_score
       # …in front of the team's logo, so the figure says whose it is.
       tile-readout-image: team_logo
+  # What it says when someone stands on it (see want-type-spec: voice).
+  voice:
+    locale: en
+    lines:
+      - I follow the game and tell you when your team scores
 
   finalResultField: summary
 
